@@ -1,0 +1,102 @@
+input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #e2e8f0;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -6px;
+      background-color: #0f172a;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+      background-color: #2563eb;
+    }
+
+    input[type="range"]:focus::-webkit-slider-thumb {
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.25);
+    }
+
+    input[type="range"]::-moz-range-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #e2e8f0;
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      background-color: #0f172a;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    /* Smooth SVG attribute morphing without zoom-like transform scaling */
+    .figure-morph {
+      transition: d 0.22s ease,
+                  fill 0.22s ease,
+                  stroke 0.22s ease,
+                  rx 0.22s ease,
+                  ry 0.22s ease,
+                  cx 0.22s ease,
+                  cy 0.22s ease;
+    }
+
+    .stage-figure-item {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: left 0.22s ease;
+    }
+
+    .stage-figure-item.is-dragging {
+      transition: none !important;
+      z-index: 40 !important;
+      cursor: grabbing !important;
+    }
+
+    /* Fullscreen / Expanded Stage Mode */
+    .stage-expanded-mode {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 60 !important;
+      border-radius: 0 !important;
+      max-width: none !important;
+      width: 100vw !important;
+      height: 100vh !important;
+    }
+
+    .stage-expanded-mode #visualizer-stage {
+      height: calc(100vh - 155px) !important;
+      max-height: none !important;
+    }
+
+    /* Smooth 64-color RGB spectrum track */
+    .spectrum-64-track {
+      position: relative;
+      height: 24px;
+      width: 100%;
+      border-radius: 9999px;
+      overflow: hidden;
+      box-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.2);
+      border: 2px solid #e2e8f0;
+    }
