@@ -10,7 +10,7 @@ async function loadPageSections() {
     slot.outerHTML = await response.text();
   }));
 
-  window.dispatchEvent(new Event("DOMContentLoaded"));
+  window.dispatchEvent(new Event("bmiSectionsLoaded"));
 }
 
 loadPageSections().catch((error) => {
