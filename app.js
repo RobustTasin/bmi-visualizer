@@ -1523,4 +1523,4 @@ const STORAGE_KEY = 'bmi_spectrum_stage_v9';
       renderAll();
     }
 
-    window.addEventListener('DOMContentLoaded', init);
+    window.addEventListener('bmiSectionsLoaded', init);
